@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Avinash Vadde | Portfolio</title>
+
+    <!-- Animate.css for utility animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <!-- Font Awesome free for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<nav class="nav">
+    <div class="nav-inner">
+        <div class="logo">Avinash</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="hero-inner">
+        <div class="hero-avatar" aria-hidden="true">
+            <!-- simple SVG avatar -->
+            <svg viewBox="0 0 120 120" class="avatar-svg" role="img" aria-hidden="true">
+                <defs>
+                    <linearGradient id="g" x1="0" x2="1">
+                        <stop offset="0" stop-color="#60a5fa"/>
+                        <stop offset="1" stop-color="#22c55e"/>
+                    </linearGradient>
+                </defs>
+                <circle cx="60" cy="60" r="58" fill="url(#g)" opacity="0.16"></circle>
+                <circle cx="60" cy="48" r="20" fill="#0b1220"></circle>
+                <rect x="20" y="78" width="80" height="28" rx="14" fill="#0b1220"></rect>
+            </svg>
+        </div>
+
+        <h1 class="animate__animated animate__fadeInDown">Vadde Avinash</h1>
+        <p class="animate__animated animate__fadeInUp animate__delay-1s">Computer Science Engineer | ML & DL Enthusiast</p>
+        <a href="#contact" class="btn animate__animated animate__pulse animate__infinite animate__delay-2s">Hire Me</a>
+    </div>
+    <div class="hero-deco" aria-hidden="true"></div>
+</header>
+
+<section id="about" class="section">
+    <h2><i class="fa-solid fa-user"></i> About Me</h2>
+    <p>
+        I am an enthusiastic Computer Science Engineering student with strong programming
+        and problem-solving skills. I have hands-on experience in Machine Learning and
+        Deep Learning projects and I am eager to apply my technical knowledge to real-world challenges.
+    </p>
+</section>
+
+<section id="skills" class="section">
+    <h2><i class="fa-solid fa-screwdriver-wrench"></i> Technical Skills</h2>
+    <div class="grid">
+        <span><i class="fa-solid fa-code"></i> C</span>
+        <span><i class="fa-brands fa-python"></i> Python</span>
+        <span><i class="fa-brands fa-java"></i> Java</span>
+        <span><i class="fa-brands fa-html5"></i> HTML</span>
+        <span><i class="fa-brands fa-css3-alt"></i> CSS</span>
+        <span><i class="fa-solid fa-database"></i> MySQL</span>
+        <span><i class="fa-solid fa-brain"></i> Machine Learning</span>
+        <span><i class="fa-solid fa-robot"></i> Deep Learning</span>
+        <span><i class="fa-brands fa-aws"></i> AWS</span>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <h2><i class="fa-solid fa-flask"></i> Projects</h2>
+
+    <div class="project">
+        <button class="project-thumb" data-title="Chronic Kidney Disease Prediction (ML)" data-desc="Model to predict CKD using patient medical features. Tools: Python, Scikit-learn.">
+            <!-- inline SVG thumbnail -->
+            <svg viewBox="0 0 320 180" class="thumb-svg" role="img" aria-hidden="true">
+                <rect width="100%" height="100%" rx="12" fill="#0b1220"></rect>
+                <g fill="#60a5fa" opacity="0.14"><rect x="12" y="12" width="120" height="24" rx="6"></rect></g>
+                <g transform="translate(24,56)"><rect width="160" height="12" rx="6" fill="#0b1220"></rect></g>
+                <circle cx="240" cy="90" r="36" fill="#22c55e" opacity="0.12"></circle>
+            </svg>
+        </button>
+        <div class="project-info">
+            <h3>Chronic Kidney Disease Prediction (ML)</h3>
+            <p>Developed a machine learning model to predict Chronic Kidney Disease at an early stage using patient medical data.</p>
+            <p><strong>Tools:</strong> Python, Google Colab</p>
+        </div>
+    </div>
+
+    <div class="project">
+        <button class="project-thumb" data-title="Object Detection using YOLOv3" data-desc="Real-time object detection using YOLOv3 suitable for surveillance and traffic monitoring.">
+            <svg viewBox="0 0 320 180" class="thumb-svg" role="img" aria-hidden="true">
+                <rect width="100%" height="100%" rx="12" fill="#0b1220"></rect>
+                <g fill="#f97316" opacity="0.12"><rect x="18" y="18" width="100" height="20" rx="6"></rect></g>
+                <g transform="translate(20,60)"><rect width="120" height="10" rx="5" fill="#0b1220"></rect></g>
+                <circle cx="240" cy="60" r="40" fill="#60a5fa" opacity="0.12"></circle>
+            </svg>
+        </button>
+        <div class="project-info">
+            <h3>Object Detection using YOLOv3</h3>
+            <p>Built a deep learning model to detect and recognize multiple objects in real-time using YOLOv3.</p>
+            <p><strong>Applications:</strong> Surveillance, Traffic Monitoring</p>
+        </div>
+    </div>
+</section>
+
+<section id="education" class="section">
+    <h2><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+    <div class="card">
+        <h3>B.Tech – Computer Science Engineering</h3>
+        <p>Madanapalle Institute of Technology &amp; Science</p>
+        <p>CGPA: 8.5</p>
+    </div>
+    <div class="card">
+        <h3>Intermediate (AP)</h3>
+        <p>95%</p>
+    </div>
+</section>
+
+<section id="achievements" class="section">
+    <h2><i class="fa-solid fa-award"></i> Achievements & Certifications</h2>
+    <ul>
+        <li>⭐ 3-Star HackerRank in C &amp; Python</li>
+        <li>📜 NPTEL – Understanding Incubation &amp; Entrepreneurship (85%)</li>
+        <li>☁ AWS Certified</li>
+        <li>🤖 AI &amp; ML Certified</li>
+        <li>🏅 Best Volleyball Player</li>
+    </ul>
+</section>
+
+<section id="contact" class="section">
+    <h2><i class="fa-solid fa-envelope"></i> Contact Me</h2>
+    <p>Email: <a href="mailto:avinashvadde68@gmail.com">avinashvadde68@gmail.com</a></p>
+    <p>Phone: <a href="tel:+918106740855">8106740855</a></p>
+    <p>
+        LinkedIn:
+        <a href="https://www.linkedin.com/in/avinash-vadde-48b50b2b4" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-linkedin"></i> View Profile
+        </a>
+    </p>
+</section>
+
+<footer>
+    <div class="footer-inner">
+        <p>© 2025 Avinash Vadde | Portfolio</p>
+        <div class="socials">
+            <a href="https://www.linkedin.com/in/avinash-vadde-48b50b2b4" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="mailto:avinashvadde68@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </div>
+</footer>
+
+<!-- Project preview modal -->
+<div id="preview" class="preview hidden" aria-hidden="true">
+    <div class="preview-inner">
+        <button id="previewClose" class="preview-close" aria-label="Close preview">&times;</button>
+        <h3 id="previewTitle"></h3>
+        <p id="previewDesc"></p>
+    </div>
+</div>
+
+</body>
+</html>
